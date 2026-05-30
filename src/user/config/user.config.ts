@@ -1,0 +1,3 @@
+export const USER_CONFIG = 'USER_CONFIG';
+export const LOGGER_SERVICE = 'LOGGER_SERVICE';
+export const USER_REPOSITORY = 'USER_REPOSITORY';
